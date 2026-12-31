@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A New Year Letter For You</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="fireworks" aria-hidden="true"></canvas>
+
+    <main class="scene">
+      <section class="envelope-stage" id="envelopeStage" aria-label="New Year greeting">
+        <p class="eyebrow">A little something for you</p>
+
+        <button class="envelope" id="envelope" type="button" aria-label="Open your New Year letter">
+          <span class="envelope-back"></span>
+          <span class="letter-preview">
+            <span class="preview-heart">♥</span>
+            <span>For you</span>
+          </span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal" aria-hidden="true">2027</span>
+        </button>
+
+        <p class="open-hint" id="openHint">
+          <span>Tap to open</span>
+          <span class="hint-arrow">↓</span>
+        </p>
+      </section>
+
+      <article class="letter" id="letter" aria-hidden="true">
+        <div class="letter-glow"></div>
+        <p class="letter-date">December 31 <span>•</span> 11:59 PM</p>
+        <h1>Happy New Year,<br /><em>my love.</em></h1>
+
+        <div class="message">
+          <p>
+            As one year becomes another, I just want you to know how grateful
+            I am to have you by my side.
+          </p>
+          <p>
+            Every memory with you made this year brighter, and I can't wait to
+            create so many more with you in the year ahead.
+          </p>i love you so much my.</p>
+        </div>
+
+        <p class="signature">May 2027 have more memories of us <span>always my baby girl ♥</span></p>
+
+        <button class="close-button" id="closeLetter" type="button" aria-label="close letter">
+          Next
+        </button>
+      </article>
+
+      <section class="photo-page" id="photoPage" aria-label="Our pictures" aria-hidden="true">
+        <div class="photo-page-content">
+          <p class="photo-eyebrow">A few favorite moments</p>
+          <h2>Our <em>memories.</em></h2>
+          <p class="photo-intro">Every picture holds a little piece of us.</p>
+
+          <div class="photo-grid">
+            <figure class="photo-card">
+              <div class="photo-frame">
+                <img src="photo1.jpg" alt="A favorite photo together" />
+              </div>
+              <figcaption class="photo-caption">January</figcaption>
+            </figure>
+            <figure class="photo-card">
+              <div class="photo-frame">
+                <img src="photo2.jpg" alt="A favorite memory together" />
+              </div>
+              <figcaption class="photo-caption">February</figcaption>
+            </figure>
+            <figure class="photo-card">
+              <div class="photo-frame">
+                <img src="photo3.jpg" alt="Another favorite memory together" />
+              </div>
+              <figcaption class="photo-caption">March</figcaption>
+            </figure>
+            <figure class="photo-card">
+              <div class="photo-frame">
+                <img src="photo4.jpg" alt="A special moment together" />
+              </div>
+              <figcaption class="photo-caption">April</figcaption>
+            </figure>
+            <figure class="photo-card">
+              <div class="photo-frame">
+                <img src="photo5.jpg" alt="A favorite adventure together" />
+              </div>
+              <figcaption class="photo-caption">May</figcaption>
+            </figure>
+            <figure class="photo-card">
+              <div class="photo-frame">
+                <img src="photo6.jpg" alt="A happy moment together" />
+              </div>
+              <figcaption class="photo-caption">June</figcaption>
+            </figure>
+            <figure class="photo-card">
+              <div class="photo-frame">
+                <img src="photo7.jpg" alt="A memory we shared together" />
+              </div>
+              <figcaption class="photo-caption">July</figcaption>
+            </figure>
+            <figure class="photo-card">
+              <div class="photo-frame">
+                <img src="photo8.jpg" alt="A sweet moment together" />
+              </div>
+              <figcaption class="photo-caption">August</figcaption>
+            </figure>
+            <figure class="photo-card">
+              <div class="photo-frame">
+                <img src="photo9.jpg" alt="A quiet moment together" />
+              </div>
+              <figcaption class="photo-caption">September</figcaption>
+            </figure>
+            <figure class="photo-card">
+              <div class="photo-frame">
+                <img src="photo10.jpg" alt="A moment choosing each other" />
+              </div>
+              <figcaption class="photo-caption">October</figcaption>
+            </figure>
+            <figure class="photo-card">
+              <div class="photo-frame">
+                <img src="photo11.jpg" alt="A memory to cherish together" />
+              </div>
+              <figcaption class="photo-caption">November</figcaption>
+            </figure>
+            <figure class="photo-card">
+              <div class="photo-frame">
+                <img src="photo12.jpg" alt="A New Year memory together" />
+              </div>
+              <figcaption class="photo-caption">December</figcaption>
+            </figure>
+          </div>
+
+          <div class="photo-actions">
+            <button class="back-button" id="backToLetter" type="button">Back to letter</button>
+            <button class="next-button" id="toFavoritePage" type="button">Continue <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="favorite-page" id="favoritePage" aria-label="My favorite photo of us" aria-hidden="true">
+        <div class="favorite-card">
+          <p class="photo-eyebrow">A moment I'll always treasure</p>
+          <h2>My favorite photo<br /><em>of us.</em></h2>
+          <figure class="favorite-photo">
+            <img src="favoritephoto.jpg" alt="A favorite photo of us together" />
+            <figcaption>One of my favorite moments with you.</figcaption>
+          </figure>
+          <p class="favorite-note">I'm so happy I get to make these memories with you, even though i'm having hardtime making this thesis you are there by my side</p>
+          <div class="photo-actions">
+            <button class="back-button" id="backToPhotos" type="button">Back to our photos</button>
+            <button class="next-button" id="toFinalPage" type="button">Continue <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-page" id="finalPage" aria-label="New Year wish" aria-hidden="true">
+        <div class="final-card">
+          <p class="photo-eyebrow">One more thing, my love</p>
+          <h2>Happy New Year,<br /><em>my love.</em></h2>
+          <p class="final-message">
+            I hope 2027 brings us even more beautiful memories, laughter, and little adventures together.
+            I can't wait to make every moment count with you.
+          </p>
+          <p class="final-signature">Here's to us, and all the memories still to come. <span>♥</span></p>
+          <button class="back-button" id="backToFavoritePhoto" type="button">Back to favorite photo</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
